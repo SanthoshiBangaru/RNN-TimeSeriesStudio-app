@@ -1,0 +1,235 @@
+/* ── Global ─────────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* ── Background ─────────────────────────────────────────────────────────── */
+.stApp {
+    background: linear-gradient(135deg, #0d0d1a 0%, #0f0f23 50%, #0a0a18 100%) !important;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #13132a 0%, #0e0e20 100%) !important;
+    border-right: 1px solid rgba(108, 99, 255, 0.2) !important;
+}
+
+.sidebar-logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #6C63FF;
+    text-align: center;
+    padding: 1rem 0 0.5rem;
+    letter-spacing: -0.5px;
+}
+
+/* ── Main Header ─────────────────────────────────────────────────────────── */
+.main-header {
+    background: linear-gradient(135deg, rgba(108,99,255,0.15) 0%, rgba(255,101,132,0.08) 100%);
+    border: 1px solid rgba(108, 99, 255, 0.3);
+    border-radius: 16px;
+    padding: 2rem 2.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+.main-header::before {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: radial-gradient(circle, rgba(108,99,255,0.05) 0%, transparent 60%);
+    animation: pulse 4s ease-in-out infinite;
+}
+@keyframes pulse { 0%,100%{opacity:.5} 50%{opacity:1} }
+.main-header h1 {
+    color: #ffffff !important;
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    margin: 0 !important;
+}
+.main-header p {
+    color: rgba(255,255,255,0.55) !important;
+    margin: 0.3rem 0 0 !important;
+    font-size: 0.95rem !important;
+}
+
+/* ── Welcome Card ─────────────────────────────────────────────────────────── */
+.welcome-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(108,99,255,0.2);
+    border-radius: 16px;
+    padding: 2.5rem;
+    text-align: center;
+    margin-top: 2rem;
+}
+.welcome-card h2 { color: #6C63FF !important; margin-bottom: 0.5rem !important; }
+.welcome-card p  { color: rgba(255,255,255,0.65) !important; }
+
+.feature-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+.feature-item {
+    background: rgba(108,99,255,0.1);
+    border: 1px solid rgba(108,99,255,0.3);
+    border-radius: 30px;
+    padding: 0.5rem 1.2rem;
+    color: #a09af0;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ── Info Box ────────────────────────────────────────────────────────────── */
+.info-box {
+    background: rgba(108,99,255,0.07);
+    border-left: 4px solid #6C63FF;
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    color: rgba(255,255,255,0.7);
+    margin: 1rem 0;
+}
+
+/* ── Train Info Bar ─────────────────────────────────────────────────────── */
+.train-info {
+    display: flex;
+    gap: 2rem;
+    background: rgba(255,255,255,0.04);
+    border-radius: 10px;
+    padding: 0.8rem 1.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(108,99,255,0.15);
+    flex-wrap: wrap;
+}
+.train-info span {
+    color: rgba(255,255,255,0.65);
+    font-size: 0.9rem;
+}
+.train-info b { color: #a09af0; }
+
+/* ── Status Text ─────────────────────────────────────────────────────────── */
+.status-text {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.6);
+    background: rgba(0,0,0,0.3);
+    padding: 0.4rem 1rem;
+    border-radius: 6px;
+    margin: 0.3rem 0;
+}
+.status-text b { color: #6C63FF; }
+
+/* ── Report Card ─────────────────────────────────────────────────────────── */
+.report-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(108,99,255,0.2);
+    border-radius: 16px;
+    padding: 2rem;
+    color: rgba(255,255,255,0.8);
+}
+.report-card h2 {
+    color: #6C63FF !important;
+    margin-bottom: 1.5rem !important;
+    font-size: 1.5rem !important;
+}
+.report-card h3 {
+    color: rgba(255,255,255,0.9) !important;
+    font-size: 1.1rem !important;
+    margin: 1.5rem 0 0.8rem !important;
+    border-bottom: 1px solid rgba(108,99,255,0.2);
+    padding-bottom: 0.3rem;
+}
+.report-card p { line-height: 1.7; color: rgba(255,255,255,0.65) !important; }
+
+/* ── Report Table ────────────────────────────────────────────────────────── */
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+.report-table th {
+    background: rgba(108,99,255,0.15);
+    color: #a09af0;
+    padding: 0.6rem 1rem;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(108,99,255,0.2);
+}
+.report-table td {
+    padding: 0.55rem 1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    color: rgba(255,255,255,0.75);
+}
+.report-table tr:hover td {
+    background: rgba(108,99,255,0.05);
+}
+.report-table b { color: #a09af0; }
+
+/* ── Metrics ─────────────────────────────────────────────────────────────── */
+[data-testid="stMetric"] {
+    background: rgba(255,255,255,0.04) !important;
+    border: 1px solid rgba(108,99,255,0.15) !important;
+    border-radius: 12px !important;
+    padding: 1rem !important;
+}
+[data-testid="stMetricLabel"] { color: rgba(255,255,255,0.5) !important; font-size: 0.78rem !important; }
+[data-testid="stMetricValue"] { color: #a09af0 !important; font-size: 1.3rem !important; font-weight: 700 !important; }
+
+/* ── Tabs ────────────────────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    background: rgba(255,255,255,0.04) !important;
+    border-radius: 12px !important;
+    padding: 4px !important;
+    gap: 4px !important;
+    border: 1px solid rgba(108,99,255,0.15) !important;
+}
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px !important;
+    color: rgba(255,255,255,0.5) !important;
+    font-weight: 500 !important;
+}
+.stTabs [aria-selected="true"] {
+    background: rgba(108,99,255,0.25) !important;
+    color: #a09af0 !important;
+}
+
+/* ── Buttons ─────────────────────────────────────────────────────────────── */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #6C63FF, #8B85FF) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.3px !important;
+    height: 2.8rem !important;
+    transition: all 0.2s !important;
+    box-shadow: 0 4px 20px rgba(108,99,255,0.3) !important;
+}
+.stButton > button[kind="primary"]:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 25px rgba(108,99,255,0.45) !important;
+}
+
+/* ── Progress Bar ────────────────────────────────────────────────────────── */
+.stProgress > div > div > div {
+    background: linear-gradient(90deg, #6C63FF, #FF6584) !important;
+    border-radius: 10px !important;
+}
+
+/* ── Dataframe ───────────────────────────────────────────────────────────── */
+[data-testid="stDataFrame"] {
+    border: 1px solid rgba(108,99,255,0.15) !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.03); }
+::-webkit-scrollbar-thumb { background: rgba(108,99,255,0.4); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(108,99,255,0.7); }
